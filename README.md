@@ -10,7 +10,7 @@ against the live kernel tree at runtime.
 
 ---
 
-## 机型识别（别搞错型号）
+## 机型
 
 | 项 | 值 | 怎么验 |
 |---|---|---|
@@ -20,10 +20,6 @@ against the live kernel tree at runtime.
 | board | `GIA_AN00_VG` | `getprop ro.board.platform` |
 | SoC | `MT6877V/ZA` = **天玑 900 / Dimensity 900** | 设备树 `model` 字段实测 |
 | dtbo 变体 | idx 6 = `GIA_AN00_VG` | `androidboot.dtbo_idx=6` |
-
-⚠️ **不是**荣耀 X40。两者同属 MT6877 家族但 SoC 版本（`MT6877V/ZA` vs `MT6877V/TZA`）
-与 board 不同，dtbo 变体也不同，混用会直接不开机。判断依据以设备树 `model`
-与 `ro.board.platform` 为准，不要凭外观或商品页。
 
 ## 硬件与软件规格
 
@@ -141,6 +137,7 @@ GPL-2.0（内核设备树为其衍生作品）。见 [LICENSE](LICENSE)。
 - MediaTek 4.14 BSP 与 MT6877 平台资料
 - `dtc` / `libfdt` / `mkdtboimg`
 - 提供 4.14 BPF 回归 NOP 补丁的社区工作
+- Deepseek Harness
 
 ---
 *Extracted and open-sourced for the geek community.*
